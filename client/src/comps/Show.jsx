@@ -10,7 +10,8 @@ export default function Show() {
 
     const getCakes = async () => {
         try {
-            const myData = await axios.get("http://localhost:7600/activity")
+            const myData = await axios.get("https://cake-app-server-0vio.onrender.com/activity")
+            //const myData = await axios.get("http://localhost:7600/activity")
             console.log(myData)
             setMyCakes(myData.data)
         } catch (err) {
